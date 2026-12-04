@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key><string>dev.visualiser.spike-tap</string>
+  <key>CFBundleName</key><string>SpikeTap</string>
+  <key>CFBundleExecutable</key><string>spike-tap</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleVersion</key><string>1</string>
+  <key>LSUIElement</key><true/>
+  <key>NSAudioCaptureUsageDescription</key><string>The visualiser listens to rekordbox or Ableton Live's master output to drive the visuals.</string>
+  <key>NSMicrophoneUsageDescription</key><string>The visualiser can listen to an audio input to drive the visuals.</string>
+</dict>
+</plist>

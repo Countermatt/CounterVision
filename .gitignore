@@ -1,0 +1,26 @@
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+# media & recordings (use Git LFS if needed later)
+Fixtures/media/
+*.mov
+*.mp4
+*.wav
+*.mp3
+*.m4a
+*.aif
+*.aiff
+*.flac
+Spikes/output/
+.build-*/
+build/
+# private photos (real people): never commit
+# face_photo*/ also covers face_photo_original/, face_photos/ … (review P5)
+face_photo*/
+invert kick photo/
+face_to_do/
+face_to_filter/
+track_separator/

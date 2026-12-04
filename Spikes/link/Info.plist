@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key><string>dev.visualiser.spike-link</string>
+  <key>CFBundleName</key><string>spike-link</string>
+  <key>NSLocalNetworkUsageDescription</key><string>The visualiser joins the Ableton Link session to follow tempo and beat from Ableton Live and rekordbox.</string>
+</dict>
+</plist>

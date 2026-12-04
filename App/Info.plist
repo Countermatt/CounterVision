@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key><string>dev.visualiser.app</string>
+  <key>CFBundleName</key><string>COUNTERVISION</string>
+  <key>CFBundleDisplayName</key><string>COUNTERVISION</string>
+  <key>CFBundleExecutable</key><string>Visualiser</string>
+  <key>CFBundleIconFile</key><string>AppIcon</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>0.1</string>
+  <key>CFBundleVersion</key><string>1</string>
+  <key>LSMinimumSystemVersion</key><string>15.0</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>LSApplicationCategoryType</key><string>public.app-category.entertainment</string>
+  <!-- Never let macOS quietly terminate the app during a show. -->
+  <key>NSSupportsAutomaticTermination</key><false/>
+  <key>NSSupportsSuddenTermination</key><false/>
+  <key>NSAudioCaptureUsageDescription</key><string>COUNTERVISION listens to rekordbox's master output (or, in the Listening rig, your browser or Spotify) to drive the visuals.</string>
+  <key>NSMicrophoneUsageDescription</key><string>COUNTERVISION can listen to an audio input (backup when app capture is unavailable).</string>
+  <key>NSLocalNetworkUsageDescription</key><string>COUNTERVISION joins the Ableton Link session to follow Ableton Live's tempo and beat (Ableton profile only).</string>
+</dict>
+</plist>
