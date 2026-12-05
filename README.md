@@ -130,6 +130,8 @@ Hard real-time rules apply. The audio IO thread does no allocation, locks, ARC o
 
 ## Licence
 
-No licence has been chosen for COUNTERVISION's own code yet. This repository vendors **Ableton Link** (`ThirdParty/link`), which is dual-licensed: **GPLv2 or later**, or a commercial licence from Ableton. Distributing a build that links Link requires either complying with the GPL or obtaining that commercial licence.
+COUNTERVISION is free software: you can redistribute it and/or modify it under the terms of the **GNU General Public License, version 3 or (at your option) any later version** (GPL-3.0-or-later). It comes with no warranty. See [`LICENSE`](LICENSE).
 
-COUNTERVISION and the COUNTERMATT logo © COUNTERMATT.
+This repository vendors **Ableton Link** (`ThirdParty/link`), licensed under GPLv2 or later (or a commercial licence from Ableton), which is compatible with GPL-3.0-or-later. Its own licence files are in `ThirdParty/link`.
+
+**Name and logo are not covered by the GPL.** "COUNTERVISION", "COUNTERMATT" and the COUNTERMATT logo (`logo/`, the idle-screen image and the app icon generated from it) © COUNTERMATT, all rights reserved. A fork may use the code under the GPL, but must not present itself as COUNTERVISION or use the logo; replace them in a distributed fork.
