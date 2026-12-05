@@ -24,3 +24,6 @@ invert kick photo/
 face_to_do/
 face_to_filter/
 track_separator/
+
+# Rust port: build output (rust/cargo.sh builds in ~/Library/Caches; this catches a plain `cargo` run)
+rust/target/

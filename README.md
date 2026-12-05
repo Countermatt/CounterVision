@@ -40,6 +40,7 @@ COUNTERVISION listens to what the DJ software is actually playing, finds the bea
 | Listening rig (Spotify / browser at home) | Built |
 | Ableton Live 12 rig (Link, MIDI clock, Max for Live, APC40) | Parked. Link is already used inside the clock. |
 | Syphon / NDI output, keystone, recording | Planned |
+| Rust/wgpu port (towards Windows / Linux) | **Experimental, dev only, never for audiences.** Geometric Tunnel, beat tracker, clock, flash limiter, tap upkeep and output rules ported and matched against Swift; see [`rust/README.md`](rust/README.md). |
 
 See [`FEATURES.md`](FEATURES.md) for the full feature list, priorities and decision log.
 
@@ -111,6 +112,7 @@ Hard real-time rules apply. The audio IO thread does no allocation, locks, ARC o
 | `Scripts/` | Build, test, icon, clock and kick analysis tools |
 | `Spikes/` | M0 feasibility spikes and their results |
 | `ThirdParty/link` | Ableton Link 4.1.1 (vendored) |
+| `rust/` | Experimental Rust/wgpu port (dev only) |
 
 ## Documentation
 

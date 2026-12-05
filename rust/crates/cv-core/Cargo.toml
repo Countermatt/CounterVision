@@ -1,0 +1,13 @@
+[package]
+name = "cv-core"
+description = "COUNTERVISION core: GPU uniform layouts, clock, musical tracker, scene parameters. No I/O, no dependencies beyond bytemuck."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+bytemuck.workspace = true
+
+[lints]
+workspace = true

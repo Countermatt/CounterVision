@@ -1,0 +1,35 @@
+[workspace]
+resolver = "3"
+members = ["crates/cv-core", "crates/cv-audio", "crates/cv-render", "crates/countervision"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+publish = false
+
+[workspace.dependencies]
+cv-core = { path = "crates/cv-core" }
+cv-audio = { path = "crates/cv-audio" }
+cv-render = { path = "crates/cv-render" }
+bytemuck = { version = "1.25", features = ["derive"] }
+wgpu = "30.0"
+naga = { version = "30.0", features = ["wgsl-in"] }
+winit = "0.30"
+cpal = "0.18"
+rtrb = "0.4"
+realfft = "3.5"
+pollster = "1.0"
+objc2 = "0.6"
+objc2-foundation = { version = "0.3.2", default-features = false, features = ["std", "NSArray", "NSDictionary", "NSString", "NSValue", "NSUUID", "NSObject", "NSEnumerator"] }
+objc2-core-foundation = { version = "0.3.2", default-features = false, features = ["std", "CFString", "CFDictionary", "CFBase"] }
+objc2-core-audio = "0.3.2"
+objc2-core-audio-types = "0.3.2"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+
+[profile.release]
+debug = 1
